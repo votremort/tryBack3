@@ -45,4 +45,4 @@ class TodosController {
   }
 }
 
-module.exports = new TodosController()
+module.exports = new TodosController();

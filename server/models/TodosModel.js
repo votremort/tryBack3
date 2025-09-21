@@ -4,4 +4,4 @@ const TodosSchema = new Schema({
   title: {type: String, required: true}
 });
 
-module.exports = model('Todos', TodosSchema)
+module.exports = model('Todos', TodosSchema);
